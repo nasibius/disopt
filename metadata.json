@@ -1,0 +1,6 @@
+{
+  "name": "DİS Optimizasyon Platformu",
+  "description": "B2B operational intelligence and route optimization platform for Deposit Return System in Turkey.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
